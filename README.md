@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:312E81,45:7C3AED,100:E99F26&amp;height=180&amp;section=header&amp;text=Harshil%20Patel&amp;fontColor=FFFFFF&amp;fontSize=46&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=BCA%20Student%20%7C%20Python%20%26%20Data%20Science%20Trainee&amp;descAlignY=68&amp;descSize=15" width="100%" alt="Harshil Patel | BCA Student | Python &amp; Data Science Trainee" />
+  <img src="./banner.svg" width="100%" alt="Harshil Patel | BCA Student | Python &amp; Data Science Trainee" />
 </div>
 
 <p align="center">
@@ -31,6 +31,3 @@ These are AI-assisted learning projects built for practice.
 - **Practice:** Small command-line programs and input validation
 - **Tools for learning:** Python, Git and Visual Studio Code
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:312E81,45:7C3AED,100:E99F26&amp;height=90&amp;section=footer" width="100%" alt="" />
-</div>
